@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>My Profile</title>
+  <link rel="shortcut icon" href="images/favicon.png">
+  <!-- Feane Bootstrap Template -->
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero_area { min-height: 75vh; }
+    .profile-img { width: 100%; max-width: 340px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 8px solid #ffbe33; }
+    .dark { background: #222831; color: #fff; }
+    .card-box { height: 100%; background: #fff; color: #222831; border-radius: 15px; padding: 25px; text-align: center; box-shadow: 0 5px 20px rgba(0,0,0,.1); }
+    .card-box i { font-size: 40px; color: #ffbe33; margin-bottom: 15px; }
+    .btn-main { display: inline-block; padding: 10px 35px; background: #ffbe33; color: #fff; border-radius: 45px; }
+    .btn-main:hover { background: #e69c00; color: #fff; }
+  </style>
+</head>
+<body>
+
+  <div class="hero_area" id="home">
+    <div class="bg-box" style="background:linear-gradient(135deg,#222831,#4a5263);"></div>
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="#home"><span>My Profile</span></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span></span></button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto"><li class="nav-item"><a class="nav-link" href="#home">Home</a></li><li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#education">Education</a></li><li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li><li class="nav-item"><a class="nav-link" href="#works">Works</a></li><li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li></ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <section class="slider_section">
+      <div class="container">
+        <div class="row"><div class="col-md-8"><div class="detail-box">
+          <h1>สวัสดีครับ</h1>
+          <p>ผม ก้องภพ แก้วหนองสังข์ รหัสนักศึกษา 6733800892 <br>สนใจด้านการพัฒนาสังคมและชุมชน</p>
+          <a href="#about">รู้จักฉัน</a>
+        </div></div></div>
+      </div>
+    </section>
+  </div>
+
+  <section id="about" class="about_section layout_padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-5 text-center">
+          <img class="profile-img" src="D:\Web_Program\lab4\myprofile\myprofile\images\kongpob_img.jpg" alt="รูปโปรไฟล์" onerror="this.onerror=null;this.src='D:\Web_Program\lab4\myprofile\myprofile\images\kongpob_img.jpg';">
+        </div>
+        <div class="col-md-7">
+          <div class="detail-box">
+            <div class="heading_container"><h2>About Me</h2></div>
+            <p>ชื่อเล่น: ก้องภพ <br>วันเกิด:17/11/2005<br>งานอดิเรก: ทำโครงการวางแผนงบประมาณ<br>เป้าหมาย: นักวิจัย นักวิชาการ อาจารย์</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="layout_padding ">
+    <div class="container">
+      <div class="heading_container heading_center mb-4"><h2>Education</h2></div>
+      <div class="row">
+        <div class="col-md-6 mb-4"><div class="card-box"><i class="fa fa-graduation-cap" aria-hidden="true"></i><h5>มหาวิทยาลัย</h5><p>มหาวิทยาลัยขอนแก่น คณะ วิทยาลัยการคอมพิวเตอร์<br>
+          สาขา ภูมิสารสนเทศศาสตร์ ชั้นปีที่ 3</p></div></div>
+        <div class="col-md-6 mb-4"><div class="card-box"><i class="fa fa-book" aria-hidden="true"></i><h5>มัธยมศึกษา</h5><p>[ชื่อโรงเรียน]<br>แผนการเรียน [ ] ปีที่จบ [ ]</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="layout_padding dark">
+    <div class="container">
+      <div class="heading_container heading_center mb-4"><h2>Skills</h2></div>
+      <div class="row">
+        <div class="col-sm-6 col-lg-3 mb-4"><div class="card-box"><i class="fa fa-html5" aria-hidden="true"></i><h5>HTML</h5><p>โครงสร้างหน้าเว็บ</p></div></div>
+        <div class="col-sm-6 col-lg-3 mb-4"><div class="card-box"><i class="fa fa-css3" aria-hidden="true"></i><h5>CSS / Bootstrap</h5><p>ตกแต่งและจัด Layout</p></div></div>
+        <div class="col-sm-6 col-lg-3 mb-4"><div class="card-box"><i class="fa fa-code" aria-hidden="true"></i><h5>JavaScript / jQuery</h5><p>Event handler และ DOM</p></div></div>
+        <div class="col-sm-6 col-lg-3 mb-4"><div class="card-box"><i class="fa fa-github" aria-hidden="true"></i><h5>Git / GitHub</h5><p>เก็บโค้ดและเผยแพร่เว็บ</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="layout_padding ">
+    <div class="container">
+      <div class="heading_container heading_center mb-4"><h2>My Works</h2></div>
+      <div class="row">
+        <div class="col-md-4 mb-4"><div class="card-box"><h5>Lab04-1</h5><p>jQuery DOM</p><a class="btn-main" href="../lab04-1.html">เปิดดู</a></div></div>
+        <div class="col-md-4 mb-4"><div class="card-box"><h5>Lab04-2</h5><p>jQuery Event Handler</p><a class="btn-main" href="../lab04-2.html">เปิดดู</a></div></div>
+        <div class="col-md-4 mb-4"><div class="card-box"><h5>Lab04-3</h5><p>Bootstrap Grid</p><a class="btn-main" href="../lab04-3.html">เปิดดู</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer_section" id="contact">
+    <div class="container">
+      <h4>Contact Me</h4>
+      <div class="contact_link_box">
+        <p><i class="fa fa-phone"></i> [เบอร์โทร]</p>
+        <p><i class="fa fa-envelope"></i> [อีเมล]</p>
+        <p><i class="fa fa-github"></i> github.com/[ชื่อบัญชี]</p>
+      </div>
+      <div class="footer-info">
+        <p>&copy; <span id="displayYear"></span> Template by <a href="https://html.design/">Free Html Templates</a>, distributed by <a href="https://themewagon.com/">ThemeWagon</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script>
+    $("#displayYear").text(new Date().getFullYear());
+    // ปิดเมนูบนมือถือหลังเลือกหัวข้อ
+    $(".nav-link").on("click", function () { $(".navbar-collapse").collapse("hide"); });
+  </script>
+</body>
+</html>
